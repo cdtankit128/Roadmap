@@ -1,0 +1,4 @@
+1.1.28+47
+• Fixed music playback with 6-layer fallback & live instance discovery
+• Resolved YouTube stream loading issues
+• Performance optimizations and stability improvements

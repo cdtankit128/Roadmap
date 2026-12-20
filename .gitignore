@@ -1,0 +1,59 @@
+# ==============================================================================
+# Personal, Private & Environment-Specific Files
+# ==============================================================================
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+**/local.properties
+
+# Server runtime secrets, pairings & personal sync/watch history data
+duebits_server/bin/pairings.json
+duebits_server/bin/sync_data.json
+
+# Compiled binaries & release archives
+duebits_server/bin/*.exe
+duebits_server/bin/*.apk
+duebits_server/bin/*.zip
+*.apk
+*.aab
+*.exe
+*.msix
+
+# ==============================================================================
+# IDE, Editor & Scratch Files (may contain local machine paths)
+# ==============================================================================
+.vscode/
+**/.idea/
+**/*.iml
+**/scratch/
+
+# ==============================================================================
+# Flutter / Dart / Build Artifacts
+# ==============================================================================
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+**/coverage/
+**/doc/api/
+**/ephemeral/
+**/ios/Flutter/.last_build_id
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/.gradle/
+
+# ==============================================================================
+# OS & Logs
+# ==============================================================================
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
